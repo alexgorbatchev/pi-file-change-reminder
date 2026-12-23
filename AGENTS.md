@@ -31,7 +31,7 @@ Pi extension that matches modified files to reminder rules and injects each remi
 - For executable behavior changes, add or update meaningful behavioral tests using the installed Pi loader and event runner.
 - Require at least 90% line and function coverage over non-test first-party source, including unexecuted modules. `just test` enforces both metrics; the coverage preload imports every source module. Tests and fixtures are excluded; exclude `scripts/` if introduced.
 - Keep environment-file loading disabled in Bun and retain the shared isolation preload. Direct `bun test` must fail outside an isolated run.
-- Consume the shared `@alexgorbatchev/pi-test-isolation` runner and guard from a pinned GitHub tag; do not copy them into this repository.
+- Consume the shared `@alexgorbatchev/pi-test-isolation` runner and guard from GitHub, pinned to a full commit SHA; do not copy them into this repository.
 - Tests remove owned files and processes on every outcome. The supervisor owns private home, caches, sessions, and scratch, and waits for its process group before removal. It is not a filesystem sandbox.
 - Rule cache tests must control modification times explicitly instead of depending on sub-millisecond filesystem timing.
 - Keep disposable artifacts in task-owned `.tmp/` children, retained records in `.state/`, and regenerable caches in `.cache/`. Never remove shared scratch by directory name.
