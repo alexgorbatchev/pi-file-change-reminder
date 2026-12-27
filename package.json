@@ -30,7 +30,7 @@
   },
   "devDependencies": {
     "@alexgorbatchev/pi-test-isolation": "github:alexgorbatchev/pi-test-isolation#f8113dc1d5f7a7070858832029ccacd068aacfdd",
-    "@alexgorbatchev/typescript-ai-policy": "github:alexgorbatchev/typescript-ai-policy#38c4b9138f57c0dcd3ebd7119cb38dc4d5c4e78c",
+    "@alexgorbatchev/typescript-ai-policy": "github:alexgorbatchev/typescript-ai-policy#c89246c09538b25e177d9184fa3a92d932f66615",
     "@earendil-works/pi-coding-agent": "1.11.0",
     "@types/bun": "~1.5.0",
     "@types/node": "^26.6.12",
