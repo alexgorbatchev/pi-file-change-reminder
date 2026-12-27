@@ -1,6 +1,6 @@
 ---
 created_on: 2026-11-05 11:35
-last_modified: 2026-11-05 11:35
+last_modified: 2026-12-26 18:53
 status: current
 ---
 
@@ -10,7 +10,7 @@ Pi extension that matches modified files to reminder rules and injects each remi
 
 ## Commands
 
-- `just setup`: install locked dependencies with Bun 1.4 or newer.
+- `just setup`: install locked dependencies with Bun 1.5 or newer.
 - `just run`: launch the installed Pi with the local extension and real user settings.
 - `just check`: read-only formatting, lint, type, unused-code, and test coverage checks.
 - `just test`: execute the suite under the shared Pi isolation supervisor.

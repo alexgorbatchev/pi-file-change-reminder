@@ -91,7 +91,7 @@ Relative `rulesFile` values are resolved from that detected project directory. A
 
 ## Development
 
-Use Bun 1.4 or newer and `just`. The extension requires Pi 1.x (1.5 or newer) from `@earendil-works` and Node.js 22.19 or newer.
+Use Bun 1.5 or newer and `just`. The extension requires Pi 1.x (1.5 or newer) from `@earendil-works` and Node.js 22.19 or newer.
 
 ```bash
 just setup
